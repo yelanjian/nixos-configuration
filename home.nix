@@ -7,6 +7,9 @@
 
   home.packages = with pkgs; [
   ];
-
+  xdg.configFile."niri" = {
+    source = ./dotfiles/niri;
+    recursive = true;
+  };
   programs.home-manager.enable = true;
 }

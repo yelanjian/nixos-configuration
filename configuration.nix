@@ -115,6 +115,7 @@
      kitty
      nautilus
      sushi
+     fish
    ];
   programs.noctalia = {
     enable = true;
