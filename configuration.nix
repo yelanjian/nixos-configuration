@@ -111,8 +111,15 @@
      fastfetch
      btop  
      nixfmt
-     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+     fuzzel
+     kitty
+     nautilus
+     sushi
    ];
+  programs.noctalia = {
+    enable = true;
+    systemd.enable = true;
+  };
   services.flatpak = {
     enable =true;
     remotes = [
@@ -135,12 +142,16 @@
       enable = true;
       tunMode = true;
       serviceMode = true;
-    };
   };
     programs.niri.enable = true;
     hardware.bluetooth.enable = true;
     services.power-profiles-daemon.enable = true;
     services.upower.enable = true;
+    services.displayManager.gdm.enable = true;
+    services.gnome.gnome-keyring.enable = true;
+    security.pam.services.gdm-password.enableGnomeKeyring = true;
+    programs.seahorse.enable = true;
+    services.gvfs.enable = true;
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;

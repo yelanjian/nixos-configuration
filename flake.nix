@@ -19,6 +19,7 @@
         modules = [
           ./configuration.nix
           nix-flatpak.nixosModules.nix-flatpak
+          inputs.noctalia.nixosModules.default
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
