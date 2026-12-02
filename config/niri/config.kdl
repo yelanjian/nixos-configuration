@@ -105,6 +105,10 @@ input {
     // automatically.
     position x=1280 y=0
 }
+  output "eDP-1" {
+	  mode "2560x1440@240.000"
+	  scale 1.5
+  }
 
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
@@ -629,5 +633,5 @@ binds {
     // Powers off the monitors. To turn them back on, do any input like
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
-    include optional=true "/home/zelio/.config/niri/noctalia.kdl"
 }
+    include optional=true "/home/zelio/.config/niri/noctalia.kdl"
