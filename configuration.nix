@@ -103,26 +103,33 @@
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
-   environment.systemPackages = with pkgs; [
-     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-     wget
-     nano
-     git
-     fastfetch
-     btop  
-     nixfmt
-     fuzzel
-     kitty
-     nautilus
-     sushi
-     fish
-   ];
-  programs.noctalia = {
-    enable = true;
-    systemd.enable = true;
-  };
+  environment.systemPackages = with pkgs; [
+    vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
+    wget
+    nano
+    git
+    fastfetch
+    btop
+    nixfmt
+    fuzzel
+    kitty
+    nautilus
+    sushi
+    xwayland-satellite
+  ];
+
+  fonts.packages = with pkgs; [
+    noto-fonts
+    noto-fonts-cjk-sans
+    noto-fonts-color-emoji
+    nerd-fonts.jetbrains-mono
+  ];
+
+  programs.fish.enable = true;
+  programs.niri.enable = true;
+
   services.flatpak = {
-    enable =true;
+    enable = true;
     remotes = [
       {
         name = "flathub";
@@ -140,19 +147,19 @@
   };
 
   programs.clash-verge = {
-      enable = true;
-      tunMode = true;
-      serviceMode = true;
+    enable = true;
+    tunMode = true;
+    serviceMode = true;
   };
-    programs.niri.enable = true;
-    hardware.bluetooth.enable = true;
-    services.power-profiles-daemon.enable = true;
-    services.upower.enable = true;
-    services.displayManager.gdm.enable = true;
-    services.gnome.gnome-keyring.enable = true;
-    security.pam.services.gdm-password.enableGnomeKeyring = true;
-    programs.seahorse.enable = true;
-    services.gvfs.enable = true;
+
+  hardware.bluetooth.enable = true;
+  services.power-profiles-daemon.enable = true;
+  services.upower.enable = true;
+  services.displayManager.gdm.enable = true;
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.gdm-password.enableGnomeKeyring = true;
+  programs.seahorse.enable = true;
+  services.gvfs.enable = true;
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;
