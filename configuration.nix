@@ -111,11 +111,11 @@
     fastfetch
     btop
     nixfmt
-    fuzzel
     kitty
     nautilus
     sushi
     xwayland-satellite
+    antigravity-hub
   ];
 
   fonts.packages = with pkgs; [
