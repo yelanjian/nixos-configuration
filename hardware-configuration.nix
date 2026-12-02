@@ -14,30 +14,30 @@
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/f18fbd24-c83f-4c2f-aa91-0a44994bd720";
+    { device = "/dev/disk/by-uuid/03dfef52-a0d8-402f-b998-c5f726d78ccf";
       fsType = "btrfs";
     };
 
   fileSystems."/home" =
-    { device = "/dev/disk/by-uuid/f18fbd24-c83f-4c2f-aa91-0a44994bd720";
+    { device = "/dev/disk/by-uuid/03dfef52-a0d8-402f-b998-c5f726d78ccf";
       fsType = "btrfs";
       options = [ "subvol=home" ];
     };
 
   fileSystems."/nix" =
-    { device = "/dev/disk/by-uuid/f18fbd24-c83f-4c2f-aa91-0a44994bd720";
+    { device = "/dev/disk/by-uuid/03dfef52-a0d8-402f-b998-c5f726d78ccf";
       fsType = "btrfs";
       options = [ "subvol=nix" ];
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/91A0-C8B2";
+    { device = "/dev/disk/by-uuid/B516-7E50";
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
   swapDevices =
-    [ { device = "/dev/disk/by-uuid/167bb8d4-ec25-4c12-b8a0-435be4d308cc"; }
+    [ { device = "/dev/disk/by-uuid/077b6a32-d154-4505-b1bc-6f094019506c"; }
     ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
