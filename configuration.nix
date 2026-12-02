@@ -116,6 +116,7 @@
     sushi
     xwayland-satellite
     antigravity-hub
+    obsidian
   ];
 
   fonts.packages = with pkgs; [
