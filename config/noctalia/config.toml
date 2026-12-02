@@ -1,3 +1,10 @@
+[bar.default]
+capsule = true
+capsule_fill = "surface_container_high"
+concave_edge_corners = false
+margin_ends = 0
+position = "left"
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
@@ -11,11 +18,11 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1024.0
-    cy = 970.0
+    cx = 853.5
+    cy = 808.33331298828125
     output = "eDP-1"
-    placement_height = 1152.0
-    placement_width = 2048.0
+    placement_height = 960.0
+    placement_width = 1707.0
     rotation = 0.0
     type = "login_box"
 
@@ -38,7 +45,16 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_weather = true
 
 [shell]
+font_family = "Noto Sans CJK SC"
 launch_apps_as_systemd_services = true
+show_close_buttons = false
+
+    [shell.panel]
+    control_center_placement = "floating"
+    open_near_click_control_center = true
+
+    [shell.shadow]
+    direction = "center"
 
 [theme]
 builtin = "Nord"
