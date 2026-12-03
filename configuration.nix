@@ -117,6 +117,7 @@
     xwayland-satellite
     antigravity-hub
     obsidian
+    glib
   ];
 
   fonts.packages = with pkgs; [
